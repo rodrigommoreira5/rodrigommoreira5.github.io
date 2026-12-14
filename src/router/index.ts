@@ -24,3 +24,7 @@ export const router = createRouter({
     },
   ],
 })
+router.afterEach((to) => {
+  if (to.name === 'demo') return;
+  document.title = to.name === 'home' ? 'RodrigoGit' : 'Page not found — RodrigoGit';
+});
