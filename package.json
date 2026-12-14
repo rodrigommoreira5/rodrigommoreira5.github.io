@@ -9,7 +9,7 @@
   },
   "scripts": {
     "dev": "vite",
-    "build": "npm run type-check && vite build && cp ./index.html ./404.html",
+    "build": "npm run type-check && vite build && cp ./dist/index.html ./dist/404.html",
     "preview": "vite preview",
     "type-check": "vue-tsc --build",
     "lint": "eslint . --max-warnings 0",
