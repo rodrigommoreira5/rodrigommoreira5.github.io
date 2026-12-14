@@ -9,7 +9,7 @@
   },
   "scripts": {
     "dev": "vite",
-    "build": "npm run type-check && vite build",
+    "build": "npm run type-check && vite build && cp ./index.html ./404.html",
     "preview": "vite preview",
     "type-check": "vue-tsc --build",
     "lint": "eslint . --max-warnings 0",
@@ -17,8 +17,7 @@
     "format": "node scripts/format.mjs --write",
     "format:check": "node scripts/format.mjs",
     "test": "node --test tests/*.test.ts",
-    "check": "npm run format:check && npm run lint && npm run type-check && npm test",
-    "postbuild": "cp ./index.html ./404.html"
+    "check": "npm run format:check && npm run lint && npm run type-check && npm test"
   },
   "dependencies": {
     "@gsap/react": "2.1.2",
