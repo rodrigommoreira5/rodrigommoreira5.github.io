@@ -7,6 +7,7 @@ import FooterNavigation from './components/FooterNavigation.vue'
 <template>
   <div class="flex flex-col min-h-dvh">
     <HeaderNavigation />
+    <header>
       <div class="wrapper">
         <nav>
           <RouterLink to="/">Home</RouterLink>

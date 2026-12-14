@@ -36,7 +36,7 @@ const pages = [
 
 <template>
   <nav class="sticky top-0 w-full z-40 shadow-md">
-    <div class="bg-purple-500">
+    <div class="bg-green-500">
       <div class="container flex justify-between items-center py-1.5 md:flex-row-reverse">
         <div class="hidden md:block w-8"></div>
         <RouterLink aria-label="Ir para página inicial" class="cursor-pointer md:my-1" to="/">
@@ -96,7 +96,7 @@ const pages = [
       </div>
     </div>
     <div class="-translate-x-full fixed inset-0 z-10 transition duration-300">
-      <div class="-translate-x-full bg-purple-500 h-full w-full max-w-64 p-4 transition duration-300">
+      <div class="-translate-x-full bg-green-500 h-full w-full max-w-64 p-4 transition duration-300">
         <div class="flex justify-end -mt-1"><button class="text-white" aria-label="Abrir/Fechar Menu"><svg
               viewBox="0 0 384 512" xmlns="http://www.w3.org/2000/svg" class="btn-md--icon">
               <path xmlns="http://www.w3.org/2000/svg"
